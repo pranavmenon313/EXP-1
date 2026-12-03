@@ -2,7 +2,7 @@
 
 | **Name:** |Pranav Menon G.k | **Reg. No.:** |26018309 |
 |---|---|---|---|
-| **Date:** | 5/11/2026| **Batch / Section:** | cse|
+| **Date:** | 5/11/2026| **Batch / Section:** |2026 - 30|
 
 ---
 
@@ -104,6 +104,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## CALCULATIONS
 
 ### A. KVL
+<img width="295" height="547" alt="Screenshot 2026-12-03 165535" src="https://github.com/user-attachments/assets/f3d79ffb-9bde-458c-8231-4595bb94be30" />
 
 According to KVL, **Vs = VR1 + VR2 + VR3**.
 
@@ -114,6 +115,7 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 **Figure 5:** KVL calculation
 
 ### B. KCL
+<img width="340" height="557" alt="Screenshot 2026-12-03 165522" src="https://github.com/user-attachments/assets/50ae7fd2-db4c-4f0e-87c3-156e0f646d9f" />
 
 According to KCL, **It = I1 + I2 + I3**.
 
