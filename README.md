@@ -2,7 +2,7 @@
 
 | **Name:** |Pranav Menon G.k | **Reg. No.:** |26018309 |
 |---|---|---|---|
-| **Date:** | 5/11/2026| **Batch / Section:** |2026 - 30|
+| **Date:** | 5/11/2026| **Batch / Section:** |260DJ084|
 
 ---
 ---
