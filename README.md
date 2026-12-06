@@ -54,14 +54,16 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
-<img width="1098" height="1080" alt="image" src="https://github.com/user-attachments/assets/95513885-7334-414e-98e8-bf1ab8fe22b8" />
+<img width="1377" height="986" alt="image" src="https://github.com/user-attachments/assets/96fb1c99-971b-4d66-96ee-f38a368895d6" />
+
 
 
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
-<img width="968" height="1058" alt="image" src="https://github.com/user-attachments/assets/4d7349fc-75e2-4000-8418-003076d5aa28" />
+<img width="1600" height="1498" alt="image" src="https://github.com/user-attachments/assets/ad3eba0b-526b-4054-be5a-5cfbd4062965" />
+
 
 
 
@@ -109,7 +111,8 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-<img width="1280" height="1232" alt="image" src="https://github.com/user-attachments/assets/dae6758f-620a-4d2f-90d1-30b8cdd2bf63" />
+<img width="1388" height="1376" alt="image" src="https://github.com/user-attachments/assets/6ab41425-3072-42b5-ac8b-38293c69bcc6" />
+
 
 
 **Figure 5:** KVL calculation
@@ -120,7 +123,8 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f6362acd-ad1e-462a-a253-c40caed58e43" />
+<img width="1124" height="1364" alt="image" src="https://github.com/user-attachments/assets/8bde38c9-e5b7-4808-947c-04da12e045c4" />
+
 
 
 **Figure 6:** KCL calculation
